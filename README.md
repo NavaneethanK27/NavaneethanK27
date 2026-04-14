@@ -38,9 +38,3 @@
 ![LeetCode Stats](https://leetcard.jacoblin.cool/navaneethan_1027?theme=dark&font=Baloo)
 
 ---
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NavaneethanK27&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NavaneethanK27&layout=compact&theme=tokyonight)
