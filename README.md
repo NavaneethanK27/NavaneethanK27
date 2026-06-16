@@ -1,10 +1,9 @@
-```md
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:00FF00,100:000000&height=220&section=header&text=Navaneethan%20K.&fontSize=50&fontColor=00FF00&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=300&text=Hi%20👋%20I'm%20Navaneethan%20K.&fontSize=50&animation=twinkling&fontColor=ffffff&color=timeGradient" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&pause=1000&color=00FF00&center=true&vCenter=true&width=800&lines=Hi+👋+I'm+Navaneethan+K.;Java+Developer;DSA+Enthusiast;Full+Stack+Learner;Problem+Solver;Open+to+Software+Developer+Opportunities" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&pause=1000&color=00FF00&center=true&vCenter=true&width=800&lines=Java+Developer;DSA+Enthusiast;Full+Stack+Learner;Problem+Solver;Always+Learning+Something+New" alt="Typing SVG" />
 </p>
 
 <h3 align="center">A passionate Full Stack Developer from India</h3>
@@ -13,7 +12,7 @@
 
 - 📚 I’m currently learning **Data Structures & Algorithms (DSA)**
 - 📫 How to reach me: **navaneethankdev@gmail.com**
-- 💻 GitHub: [NavaneethanK27](https://github.com/NavaneethanK27)
+- 💻 GitHub: **NavaneethanK27**
 
 ---
 
@@ -52,7 +51,7 @@
 
 ## 📊 GitHub Stats
 
-![Navaneethan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=NavaneethanK27&show_icons=true&theme=chartreuse-dark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NavaneethanK27&show_icons=true&theme=chartreuse-dark)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NavaneethanK27&layout=compact&theme=chartreuse-dark)
 
@@ -67,4 +66,3 @@
 ## 👀 Profile Views
 
 ![](https://komarev.com/ghpvc/?username=NavaneethanK27&color=00ff00&style=for-the-badge)
-```
